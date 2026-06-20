@@ -9,8 +9,3 @@ wheels/
 # Virtual environments
 .venv
 .env
-
-# Large datasets & uploads
-KDDTrain+.txt
-sample_network_traffic.csv
-uploads/
